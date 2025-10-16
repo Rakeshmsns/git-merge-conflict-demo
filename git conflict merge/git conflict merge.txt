@@ -1,0 +1,20 @@
+ > App.js
+   51  git add App.js
+   52  git commit -m "intial commit with greet function"
+   53  git branch feature1
+   54  git branch feature2
+   55  git checkout feature1
+   56  function great() { console.log('hello from Alice - feature1');
+   57  git add App.js
+   58  git commit -m "Modified great function in feature1"
+   59  git checkout feature2
+   60  function greet() { console.log('hello from bob - feature2');
+   61  git add App.js
+   62  git commit -m "Modified greet function in feature2"
+   63  git checkout main
+   64  git merge feature1
+   65  git merge feature2
+   66  git remote add origin https://github.com/<your-username>/git-merge-conflict-demo.git
+   67  git remote add origin https://github.com/<your-Rakeshmsns>/git-merge-conflict-demo.git
+   68  git remote add origin https://github.com/<Rakeshmsns>/git-merge-conflict-demo.git
+   69  history
